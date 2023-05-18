@@ -10,7 +10,7 @@ https://api.staging.v2.pedidopago.com.br/ms-erp-gateway/docs#put-/ms-erp-gateway
 ![image](https://github.com/pedidopago/wabaman-contrib/assets/1563110/4c9f9d31-0358-48d0-90f8-06bca3da25f3)
 No exemplo acima, eu cadastrei para toda vez que mensagens sejam trocadas com o meu telefone, estas mensagens estarão na API no branch_id `01EM2CNQFTXQVBBRXZPZJAV3RT`.
 
-Aps cadastrar o seu(s) telefone(s), é preciso enviar uma mensagem p/ este telefone +5511 para completar o pré cadastro de swap de branches no staging. Esta etapa só precisa acontecer uma única vez. Adicione este contato no seu WhatsApp e envie qualquer mensagem de texto.
+Aps cadastrar o seu(s) telefone(s), é preciso enviar uma mensagem p/ este telefone +5511970721044 para completar o pré cadastro de swap de branches no staging. Esta etapa só precisa acontecer uma única vez. Adicione este contato (+5511970721044) no seu WhatsApp e envie qualquer mensagem de texto.
 
 ### Enviar Mensagens
 
