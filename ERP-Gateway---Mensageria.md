@@ -25,3 +25,14 @@ https://api.staging.v2.pedidopago.com.br/ms-erp-gateway/docs#post-/ms-erp-gatewa
 
 ### Receber Mensagens
 
+Uma informação detalhada da estrutura de resposta das mensagens está em:
+
+https://api.staging.v2.pedidopago.com.br/ms-erp-gateway/docs#get-/ms-erp-gateway/v1/messages/sync
+
+`GET /ms-erp-gateway/v1/messages/sync`
+
+![image](https://github.com/pedidopago/wabaman-contrib/assets/1563110/c4a0f6a8-b686-4d84-bb51-db749839bf50)
+
+### Remover mensagens já lidas
+
+
