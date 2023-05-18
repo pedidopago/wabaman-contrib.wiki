@@ -10,7 +10,18 @@ https://api.staging.v2.pedidopago.com.br/ms-erp-gateway/docs#put-/ms-erp-gateway
 ![image](https://github.com/pedidopago/wabaman-contrib/assets/1563110/4c9f9d31-0358-48d0-90f8-06bca3da25f3)
 No exemplo acima, eu cadastrei para toda vez que mensagens sejam trocadas com o meu telefone, estas mensagens estarão na API no branch_id `01EM2CNQFTXQVBBRXZPZJAV3RT`.
 
+Aps cadastrar o seu(s) telefone(s), é preciso enviar uma mensagem p/ este telefone +5511 para completar o pré cadastro de swap de branches no staging. Esta etapa só precisa acontecer uma única vez. Adicione este contato no seu WhatsApp e envie qualquer mensagem de texto.
+
 ### Enviar Mensagens
 
 O Meta tem uma regra para iniciar conversas com um cliente. Caso a conversa não tenha sido iniciada pelo cliente (nas últimas 24h),
-só será possível enviar mensagens de template. Em nossa implementação, criamos um safe degradation para este caso, que envia um template antes da mensagem de texto|documento|imagem para 
+só será possível enviar mensagens de template. Em nossa implementação, criamos um safe degradation para este caso, que envia um template antes da mensagem de texto|documento|imagem para o cliente.
+
+Exemplo de Envio de Mensagem:
+
+https://api.staging.v2.pedidopago.com.br/ms-erp-gateway/docs#post-/ms-erp-gateway/v1/message
+
+![image](https://github.com/pedidopago/wabaman-contrib/assets/1563110/90f81bed-c8e4-485c-86cc-c6eaf62fe5b5)
+
+### Receber Mensagens
+
