@@ -7,10 +7,18 @@ uma rota que troca o branch ao enviar/receber mensagens desse telefone:
 
 https://api.staging.v2.pedidopago.com.br/ms-erp-gateway/docs#put-/ms-erp-gateway/v1/messages/replace-branch
 
+```jsonc
+{
+  "business_branch_id": "01GFPBDTDN6ZY0YEZSH8VFHPA4", // branch id do telefone 5511970721044
+  "business_phone_number": "5511970721044",
+  "business_store_id": "01EM2CNQFJG4VWS5BMT8B2H6YF", // store id do telefone 5511970721044
+  "client_branch_id": "01GQ7XWCC2QK3RMJ10ATGRNMDG", // branch id da filial/matriz da farmacia
+  "client_phone_number": "XXYYZZZZZZZZZ" // meu tel
+}
+```
+
 ![image](https://github.com/pedidopago/wabaman-contrib/assets/1563110/a513a74f-20ea-4deb-ab9d-fd1998a8f18f)
 No exemplo acima, eu cadastrei para toda vez que mensagens sejam trocadas com o meu telefone, estas mensagens estarão na API no branch_id `01GQ7XWCC2QK3RMJ10ATGRNMDG` (que o meu token tem acesso).
-
-Aps cadastrar o seu(s) telefone(s), é preciso enviar uma mensagem p/ este telefone +5511970721044 para completar o pré cadastro de swap de branches no staging. Esta etapa só precisa acontecer uma única vez. Adicione este contato (+5511970721044) no seu WhatsApp e envie qualquer mensagem de texto.
 
 ### Enviar Mensagens
 
