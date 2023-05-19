@@ -35,4 +35,6 @@ https://api.staging.v2.pedidopago.com.br/ms-erp-gateway/docs#get-/ms-erp-gateway
 
 ### Remover mensagens já lidas
 
+https://api.staging.v2.pedidopago.com.br/ms-erp-gateway/docs#delete-/ms-erp-gateway/v1/messages/sync
 
+![image](https://github.com/pedidopago/wabaman-contrib/assets/1563110/fc6fe3c6-93e1-457a-91b3-03cf1b531650)
