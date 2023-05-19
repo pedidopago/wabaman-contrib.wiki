@@ -31,6 +31,22 @@ https://api.staging.v2.pedidopago.com.br/ms-erp-gateway/docs#post-/ms-erp-gatewa
 
 ![image](https://github.com/pedidopago/wabaman-contrib/assets/1563110/90f81bed-c8e4-485c-86cc-c6eaf62fe5b5)
 
+Exemplo de template simples:
+```jsonc
+{
+  "to": "XXYYZZZZZZZZZ",
+  "type": "template",
+  "read_messages": true, // automaticamente marcar mensagens anteriores que o cliente enviou como lidas
+  "agent_name": "John Doe", // é possível enviar o nome do colaborador que enviou esta mensagem
+  "template": {
+    "name": "boas_vindas",
+    "language": {
+      "code": "pt_BR"
+    }
+  }
+}
+```
+
 ### Receber Mensagens
 
 Uma informação detalhada da estrutura de resposta das mensagens está em:
