@@ -13,7 +13,7 @@ https://api.staging.v2.pedidopago.com.br/ms-erp-gateway/docs#put-/ms-erp-gateway
   "business_phone_number": "5511970721044",
   "business_store_id": "01EM2CNQFJG4VWS5BMT8B2H6YF", // store id do telefone 5511970721044
   "client_branch_id": "01GQ7XWCC2QK3RMJ10ATGRNMDG", // branch id da filial/matriz da farmacia
-  "client_phone_number": "XXYYZZZZZZZZZ" // meu tel
+  "client_phone_number": "XXYYZZZZZZZZZ" // telefone do cliente teste
 }
 ```
 
