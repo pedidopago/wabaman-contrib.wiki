@@ -75,6 +75,6 @@ POST  https://api.staging.v2.pedidopago.com.br/ms-erp-gateway/v1/inquiry/erpid
 }
 ```
 
-### Criar/atualizar orçmentos
+### Criar/atualizar orçamentos
 
 https://api.staging.v2.pedidopago.com.br/ms-erp-gateway/docs#put-/ms-erp-gateway/v1/inquiry/quotation
