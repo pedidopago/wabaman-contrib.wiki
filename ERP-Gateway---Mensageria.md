@@ -62,3 +62,19 @@ https://api.staging.v2.pedidopago.com.br/ms-erp-gateway/docs#get-/ms-erp-gateway
 https://api.staging.v2.pedidopago.com.br/ms-erp-gateway/docs#delete-/ms-erp-gateway/v1/messages/sync
 
 ![image](https://github.com/pedidopago/wabaman-contrib/assets/1563110/fc6fe3c6-93e1-457a-91b3-03cf1b531650)
+
+### Criar/Atualizar o ERP ID de uma Inquiry
+
+https://api.staging.v2.pedidopago.com.br/ms-erp-gateway/docs#put-/ms-erp-gateway/v1/inquiry/erpid
+
+POST  https://api.staging.v2.pedidopago.com.br/ms-erp-gateway/v1/inquiry/erpid
+```json
+{
+  "inquiry_id": "01H1MEMX6S9Q0EB6YWAT66NT1B",
+  "erp_id": "123456A"
+}
+```
+
+### Criar/atualizar orçmentos
+
+https://api.staging.v2.pedidopago.com.br/ms-erp-gateway/docs#put-/ms-erp-gateway/v1/inquiry/quotation
